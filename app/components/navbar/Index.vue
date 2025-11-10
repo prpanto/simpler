@@ -44,13 +44,11 @@ const navigation = [
           <Sun v-else />
         </Button>
         
-        <Button variant="outline" class="hidden sm:inline-flex">Sign In</Button>
-        <Button class="hidden sm:inline-flex">Get Started</Button>
+        <Button variant="outline" class="hidden md:inline-flex">Sign In</Button>
+        <Button class="hidden md:inline-flex">Get Started</Button>
 
         <!-- Mobile Menu -->
-        <div class="md:hidden">
-          <NavbarSheet :navigation />
-        </div>
+        <NavbarSheet class="md:hidden" :navigation />
       </div>
     </div>
   </nav>

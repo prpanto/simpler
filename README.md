@@ -4,7 +4,7 @@ A modern, responsive landing page template built with Nuxt.js, Vue.js, Tailwind 
 
 ## Demo
 
-[Live Demo](simpler-prpanto.vercel.app)
+[Live Demo](https://simpler-prpanto.vercel.app)
 
 ## Preview
 

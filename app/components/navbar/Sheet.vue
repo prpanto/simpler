@@ -17,16 +17,16 @@ defineProps<{
 </script>
 
 <template>
-  <Sheet>
-    <SheetTrigger asChild>
+  <Sheet class="md:hidden">
+    <SheetTrigger asChild class="md:hidden">
       <Button variant="outline" size="icon">
         <Menu />
       </Button>
     </SheetTrigger>
 
-    <SheetContent>
+    <SheetContent class="p-4">
       <Logo />
-      <NavbarMenu :navigation />
+      <NavbarMenu :navigation orientation="vertical" class="flex-0" />
 
       <div class="mt-8 space-y-4">
         <Button variant="outline" class="w-full sm:hidden">Sign In</Button>
